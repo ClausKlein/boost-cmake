@@ -246,7 +246,7 @@ jobs:
           arch: x64
 
       - name: Configure CMake
-        run: cmake --preset ${{env.BUILD_TYPE}} --log-level=VERBOSE -D BOOST_USE_MODULES=ON
+        run: cmake --preset ${{env.BUILD_TYPE}} --log-level=VERBOSE -D BOOST_USE_MODULES=OFF
 
       - name: Build
         # Build your program with the given configuration
