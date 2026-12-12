@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.30...4.5)
 
 include(../cmake/prelude.cmake)
 
-# test boost-cmake 1.92.0.3
+# test boost-cmake 1.92.0.4
 project(BoostExamples LANGUAGES CXX C)
 
 enable_testing()

@@ -24,7 +24,7 @@ option(BUILD_SHARED_LIBS "Build shared libraries" NO)
 set(BOOST_INCLUDE_LIBRARIES any pfr beast filesystem headers)
 set(BOOST_USE_MODULES ON)
 set(Boost_VERBOSE ON)
-CPMAddPackage("gh:ClausKlein/boost-cmake#v1.92.0-rc3")
+CPMAddPackage("gh:ClausKlein/boost-cmake#v1.92.0-rc4")
 
 add_libray(${PROJECT_NAME} my_sources.cpp)
 # ...
